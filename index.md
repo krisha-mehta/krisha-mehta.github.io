@@ -15,8 +15,8 @@ permalink: /
         </p>
         <p>My recent work examines:</p>
         <ul class="about-list">
-            <li><a href="#pub-disclosure">How designers decide what to disclose</a> under various constraints</li>
-            <li><a href="#pub-purrsuasion">How people use visualizations</a> for negotiated data sharing</li>
+            <li><a href="#pub-disclosure">How designers show, hide, and distort information</a> under various disclosure constraints</li>
+            <li><a href="#pub-purrsuasion">How people with asymmetric access</a> use visualizations for negotiated data sharing</li>
             <li><a href="#pub-geospatial">How uncertainty representations</a> with varying informativeness influence decision-making</li>
         </ul>
         <p>
