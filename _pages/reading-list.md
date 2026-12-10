@@ -7,7 +7,7 @@ permalink: /reading-list/
 <h1 class="page-title">Reading List</h1>
 
 <div class="reading-intro">
-    I love reading and try to do it whenever I can. Here is a selected list of books I have read — my favourite ones are <strong style="color:#4F4086; font-weight:600;">highlighted</strong>.
+    I love reading and try to do it whenever I can. Here is a selected list of books I have read — my favourite ones are <strong style="color:#800000; font-weight:600;">highlighted</strong>.
 </div>
 
 <ul class="book-list">
