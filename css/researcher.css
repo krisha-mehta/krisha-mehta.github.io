@@ -265,6 +265,21 @@ img {
     margin-bottom: 0;
 }
 
+.about-list {
+    margin: -0.4rem 0 1rem 1.2rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+}
+
+.about-list li {
+    margin-bottom: 0.3rem;
+    padding-left: 0.2rem;
+}
+
+.about-list li::marker {
+    color: var(--maroon);
+}
+
 .about-text a {
     color: var(--maroon);
     border-bottom: 1px solid var(--grey-light);
@@ -370,6 +385,29 @@ img {
 .pub-details {
     flex: 1;
     min-width: 0;
+}
+
+.pub-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.pub-tag {
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--grey-dark);
+    background: #f2f2f2;
+    padding: 0.15rem 0.55rem;
+    border-radius: 3px;
+}
+
+.publication {
+    scroll-margin-top: 1.5rem;
 }
 
 .pub-title {

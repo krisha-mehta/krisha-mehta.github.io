@@ -11,8 +11,14 @@ permalink: /
             Hi! I am Krisha Mehta, a PhD student in the <a href="https://cs.uchicago.edu/" target="_blank">Department of Computer Science</a> at the <a href="https://www.uchicago.edu/" target="_blank">University of Chicago</a>. I am advised by Prof. <a href="https://people.cs.uchicago.edu/~kalea/" target="_blank">Alex Kale</a> at the <a href="https://data-cognition-lab.org/" target="_blank">Data Cognition Lab</a>.
         </p>
         <p>
-            I am interested in studying how visualizations can help people reason about uncertainty and drive their decision-making. My work sits at the intersection of human-computer interaction, data visualization, and cognitive science.
+            I am interested in information asymmetry in data interaction: situations where the people who create, share, and consume data know different things. Drawing on psychology, behavioral economics, privacy, and HCI, I study how both what information a visualization contains and how that information is presented shape the way people reason, negotiate, and make decisions.
         </p>
+        <p>My recent work examines:</p>
+        <ul class="about-list">
+            <li><a href="#pub-disclosure">How designers decide what to disclose</a> under various constraints</li>
+            <li><a href="#pub-purrsuasion">How people use visualizations</a> for negotiated data sharing</li>
+            <li><a href="#pub-geospatial">How uncertainty representations</a> with varying informativeness influence decision-making</li>
+        </ul>
         <p>
             Apart from research, I love to buy and read books (yes, those are two separate hobbies) and can cook a mean daal makhani.
         </p>
@@ -24,7 +30,7 @@ permalink: /
     <ul class="news-list">
         <li class="news-item">
             <span class="news-date">Dec 2026</span>
-            <span>Giving a talk and presenting a poster at the UChicago DSI Research Day.</span>
+            <span>Gave a talk and presented a poster at the UChicago DSI Research Day.</span>
         </li>
         <li class="news-item">
             <span class="news-date">Oct 2026</span>
@@ -65,12 +71,13 @@ permalink: /
     <h2 class="section-title">Publications</h2>
     <div class="pub-list">
 
-        <div class="publication">
+        <div class="publication" id="pub-purrsuasion">
             <div class="pub-layout">
                 <div class="pub-teaser">
                     <img src="/img/purrsuasion/teaser.png" alt="Purrsuasion teaser figure">
                 </div>
                 <div class="pub-details">
+                    <div class="pub-tags"><span class="pub-tag">Disclosure</span><span class="pub-tag">Trust &amp; Negotiation</span></div>
                     <div class="pub-title">Investigating Ethical Data Communication with <em>Purrsuasion</em>: An Educational Game about Negotiated Data Disclosure</div>
                     <div class="pub-authors">
                         <span class="me">Krisha Mehta</span>, Sami Elahi, Alex Kale
@@ -86,12 +93,13 @@ permalink: /
             </div>
         </div>
 
-        <div class="publication">
+        <div class="publication" id="pub-geospatial">
             <div class="pub-layout">
                 <div class="pub-teaser">
                     <img src="/img/geospatial/teaser.png" alt="Geospatial uncertainty teaser figure">
                 </div>
                 <div class="pub-details">
+                    <div class="pub-tags"><span class="pub-tag">Uncertainty</span><span class="pub-tag">Decision-Making</span></div>
                     <div class="pub-title">Evaluating Uncertainty Visualizations for Geospatial Decision-Making</div>
                     <div class="pub-authors">
                         <span class="me">Krisha Mehta</span>, Julia Koschinsky, Alex Kale
@@ -107,12 +115,13 @@ permalink: /
             </div>
         </div>
 
-        <div class="publication">
+        <div class="publication" id="pub-disclosure">
             <div class="pub-layout">
                 <div class="pub-teaser">
                     <img src="/img/disclosure/Comic.png" alt="Designing for Disclosure teaser figure">
                 </div>
                 <div class="pub-details">
+                    <div class="pub-tags"><span class="pub-tag">Disclosure</span><span class="pub-tag">Privacy</span></div>
                     <div class="pub-title">Designing for Disclosure in Data Visualizations</div>
                     <div class="pub-authors">
                         <span class="me">Krisha Mehta</span>, Gordon Kindlmann, Alex Kale
