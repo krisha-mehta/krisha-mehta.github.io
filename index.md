@@ -23,11 +23,27 @@ permalink: /
     <h2 class="section-title">What's New</h2>
     <ul class="news-list">
         <li class="news-item">
+            <span class="news-date">Dec 2026</span>
+            <span>Giving a talk and presenting a poster at the UChicago DSI Research Day.</span>
+        </li>
+        <li class="news-item">
+            <span class="news-date">Oct 2026</span>
+            <span>Presented my research at the People and Technology Seminar at UChicago.</span>
+        </li>
+        <li class="news-item">
+            <span class="news-date">Sep 2026</span>
+            <span>Submitted two first-author papers to CHI 2027.</span>
+        </li>
+        <li class="news-item">
+            <span class="news-date">Jul 2026</span>
+            <span>Selected to present at the Doctoral Colloquium at IEEE VIS 2026.</span>
+        </li>
+        <li class="news-item">
             <span class="news-date">Jun 2026</span>
             <span>Attended the PrivaCI Symposium at UIUC.</span>
         </li>
         <li class="news-item">
-            <span class="news-date">Winter–Spring 2026</span>
+            <span class="news-date">Winter–<br>Spring 2026</span>
             <span>Organized the People and Technology Seminar at UChicago.</span>
         </li>
         <li class="news-item">
